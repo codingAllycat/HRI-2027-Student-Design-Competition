@@ -61,8 +61,8 @@ The green areas are where the robot may move. The orange star marks the widest o
 Three undergraduate students from three different universities, with no advisor or lab support.
 
 - **Taeheon Lee** (Korea University, Civil, Environmental and Architectural Engineering + Electrical Engineering; exchange student at NYU): concept and its two major revisions, writing the whole paper, station selection criteria and data sources, on-site platform measurement, turning the mock-demo feedback into needs (W1–W7) and robot requirements (N1–N14), design goals and evaluation plan, demo plan, final LaTeX assembly and submission.
-- **Bosung Kim** (Seoul National University) and **Jimin Bella Kwon** (Kyungpook National University): robot demo hardware and software (Arduino UNO R4 WiFi, phone as screen and main controller, person detection on the miniature platform) and the demo video.
-  <!-- TODO: say which teammate did which part, after checking with them. -->
+- **Bosung Kim** (Seoul National University): built the robot demo (Arduino UNO R4 WiFi, phone as screen and main controller, person detection on the miniature platform) and filmed the demo footage.
+- **Jimin Bella Kwon** (Kyungpook National University): made the final submission video.
 
 ## Use of generative AI
 
