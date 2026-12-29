@@ -2,6 +2,8 @@
 
 **We designed a robot that approaches subway riders, invites them to draw, and decorates the station with the collected drawings, turning a space people only pass through into a "place."**
 
+It is translated from "README_korean.md"
+
 [Submitted paper (PDF, 4 pages)](paper/Mockingbird_HRI2027_SDC_submission.pdf) · [한국어 README](README_ko.md) · [HRI 2027 Student Design Competition](https://humanrobotinteraction.org/2027/student-design-competition/) (theme: *Robots in Public Spaces*)
 
 I worked on this project with two teammates (a team of three) for the HRI 2027 Student Design Competition.
